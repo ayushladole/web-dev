@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms 3</title>
+</head>
+<body>
+    <h2>Choose your role: </h2>
+    <br>
+    
+    <select name="profession" id="profession">
+    <option>Select your option</option>
+    <option value="student">Student</option>
+    <option value="dev">Dev</option>
+    </select>
+    <div>
+    <input type="range" min="0" id="vol" max="100" name="vol"/>
+    <label for="vol">Volume</label>
+    </div>
+    <br>
+    <textarea id="message"></textarea>
+    <label for="message">Pls provide feedback</label> 
+
+    <form action="/action.html">
+        <button>Submit</button>
+    </form>
+
+
+    <!-- Practice q9 -->
+    <h2>Registration form</h2>
+    <input type="text" placeholder="First name" id="firstname">
+    <input type="text" placeholder="Last name" id="lastname">
+    <br>
+    Please select gender: 
+    <select name="gender" id="gender">
+        <option value="male">Male</option>
+        <option value="female">Female</option>
+
+    </select>
+    <br>Do you agree to all the terms and services? 
+    <input type="checkbox" name="t&c" id="t&c">
+    <label for="t&c">Yes i agree</label>
+    <br>
+    <button>Register</button>
+    
+</body>
+</html>

@@ -1,0 +1,29 @@
+h1{
+    text-align:center;
+    text-decoration:red wavy underline;
+    letter-spacing: 5px;
+    font-size:25px;
+    font-family: "Brush Script MT";
+}
+
+h3{
+    text-align:right;
+    text-decoration: rgb(124,43,56) dotted line-through;
+    font-family: impact;
+}
+p{
+    text-align: justify;
+    font-weight:400;
+    line-height: 2.5;
+    font-size:20px;
+    font-family:segoe;
+}
+
+h2{
+    font-weight: 800;
+    text-decoration: double overline;
+}
+
+a{
+    text-decoration: none;
+}

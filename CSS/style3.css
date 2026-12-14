@@ -1,0 +1,108 @@
+/* *{
+    /* font-family: 'Courier New', Courier, monospace; */
+    /* background-color: aqua; 
+} */
+
+/* h3{
+    color:purple;
+} */
+
+h1,h3{
+    color:#B92B27;
+}
+
+#login{
+    color:aqua;
+    background-color: brown;
+}
+
+#signup{
+    color:burlywood;
+    background-color: blueviolet;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.b1{
+    background-color: grey;
+    color:black;
+}
+
+.post a{
+    color:green;
+    text-decoration: none;
+}
+
+nav ul a{
+    color:grey;
+    text-decoration: none;
+}
+
+p+h3{
+    text-decoration: underline;
+}
+
+.b1+button{
+    color:aqua;
+    background-color: blueviolet;
+}
+
+div>input{
+    color:grey;
+    background-color: black;
+}
+
+input[type="password"]{
+    color:antiquewhite;
+}
+
+input[type="text"]{
+    color:wheat;
+    
+}
+
+#myID{
+    color:green;
+}
+
+button:hover{
+    color:grey;
+    background-color: black;
+}
+
+h3:hover{
+    text-decoration: none;
+}
+
+button:active{
+    background-color: hotpink;
+    color:brown;
+}
+
+p:hover{
+    color:green;
+
+}
+
+p:active{
+    color:red;
+    font-weight: 600;
+}
+
+input[type="radio"]:checked + label{
+    color:red;
+    font-weight: 600;
+}
+
+h1::first-letter{
+    color:green;
+font-size: 200%;
+}
+
+p::first-line{
+    color:black;
+    
+}
+
+p::selection{
+    background-color: lime;
+}

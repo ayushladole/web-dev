@@ -106,3 +106,11 @@ p::first-line{
 p::selection{
     background-color: lime;
 }
+
+h3{
+    background-color:yellow;
+}
+
+h3{
+    background-color: blue;
+}

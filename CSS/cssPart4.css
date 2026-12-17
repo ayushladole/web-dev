@@ -1,0 +1,30 @@
+div{
+    height: 100px;
+    width: 100px;
+    background-color: rgba(162, 255, 0, 0.707);
+    margin-top:30px;
+    margin: 0 auto;
+    transition: margin-top 2s ease-in 0.2s;
+}
+
+/* #opacity{
+    background-color: #ffa511;
+    opacity: 0.9;
+} */
+
+div:hover{
+    margin-top: 400px;
+    background-color: pink;
+}
+
+#one{
+    background-color: aqua;
+    
+}
+
+#one:hover{
+    margin-top:0;
+    transition: 2s;
+    background-color: bisque;
+    transform: rotate(45deg);
+}

@@ -1,0 +1,28 @@
+h1{
+    background-color: yellow;
+    border: 2px solid black;
+}
+
+@media (width: 400px) {
+    h1{
+        background-color: red;
+        color: azure;
+    }
+    div{
+        height: 100px;
+        width: 100px;
+        background-color: grey;
+    }
+}
+
+@media(min-width: 420px){
+    h1{
+        background-color: chartreuse;
+    }
+
+    div{
+        background-color: blue;
+        height: 100px;
+        width: 100px;
+    }
+}
